@@ -1,0 +1,512 @@
+>contig_0 len=4 cov=2764.00
+CTCC
+>contig_1 len=4 cov=2950.00
+CTCG
+>contig_2 len=4 cov=2865.00
+CTCT
+>contig_3 len=4 cov=2708.00
+CTCA
+>contig_4 len=4 cov=2961.00
+TCCT
+>contig_5 len=4 cov=3085.00
+TCCC
+>contig_6 len=4 cov=4336.00
+TCCG
+>contig_7 len=4 cov=4931.00
+TCCA
+>contig_8 len=4 cov=3479.00
+CCTT
+>contig_9 len=4 cov=6672.00
+CCTG
+>contig_10 len=4 cov=1013.00
+CCTA
+>contig_11 len=4 cov=2044.00
+CCTC
+>contig_12 len=4 cov=5848.00
+CTTT
+>contig_13 len=4 cov=5990.00
+CTTC
+>contig_14 len=4 cov=2309.00
+CTTA
+>contig_15 len=4 cov=2146.00
+CTTG
+>contig_16 len=4 cov=5089.00
+TTTA
+>contig_17 len=4 cov=8830.00
+TTTT
+>contig_18 len=4 cov=6697.00
+TTTG
+>contig_19 len=4 cov=6817.00
+TTTC
+>contig_20 len=4 cov=4860.00
+TTAT
+>contig_21 len=4 cov=4748.00
+TTAA
+>contig_22 len=4 cov=1799.00
+TTAG
+>contig_23 len=4 cov=4168.00
+TTAC
+>contig_24 len=4 cov=3344.00
+TATG
+>contig_25 len=4 cov=4973.00
+TATC
+>contig_26 len=4 cov=4322.00
+TATT
+>contig_27 len=4 cov=1917.00
+TATA
+>contig_28 len=4 cov=4812.00
+ATGA
+>contig_29 len=4 cov=3341.00
+ATGT
+>contig_30 len=4 cov=5530.00
+ATGG
+>contig_31 len=4 cov=6002.00
+ATGC
+>contig_32 len=4 cov=5023.00
+TGAC
+>contig_33 len=4 cov=6979.00
+TGAT
+>contig_34 len=4 cov=6355.00
+TGAA
+>contig_35 len=4 cov=2700.00
+TGAG
+>contig_36 len=4 cov=3950.00
+GACC
+>contig_37 len=4 cov=3219.00
+GACA
+>contig_38 len=4 cov=5430.00
+GACG
+>contig_39 len=4 cov=2470.00
+GACT
+>contig_40 len=4 cov=3366.00
+ACCC
+>contig_41 len=4 cov=6661.00
+ACCA
+>contig_42 len=4 cov=6931.00
+ACCG
+>contig_43 len=4 cov=3438.00
+ACCT
+>contig_44 len=4 cov=4006.00
+CCCA
+>contig_45 len=4 cov=4693.00
+CCCG
+>contig_46 len=4 cov=2554.00
+CCCC
+>contig_47 len=4 cov=2375.00
+CCCT
+>contig_48 len=4 cov=9767.00
+CCAG
+>contig_49 len=4 cov=5364.00
+CCAC
+>contig_50 len=4 cov=5610.00
+CCAT
+>contig_51 len=4 cov=3822.00
+CCAA
+>contig_52 len=4 cov=5884.00
+CAGA
+>contig_53 len=4 cov=10806.00
+CAGC
+>contig_54 len=4 cov=6714.00
+CAGG
+>contig_55 len=4 cov=5295.00
+CAGT
+>contig_56 len=4 cov=2871.00
+AGAC
+>contig_57 len=4 cov=4389.00
+AGAT
+>contig_58 len=4 cov=5010.00
+AGAA
+>contig_59 len=4 cov=2892.00
+AGAG
+>contig_60 len=4 cov=4429.00
+CACG
+>contig_61 len=4 cov=3554.00
+CACT
+>contig_62 len=4 cov=6644.00
+CACC
+>contig_63 len=4 cov=3368.00
+CACA
+>contig_64 len=4 cov=7261.00
+ACGC
+>contig_65 len=4 cov=3507.00
+ACGT
+>contig_66 len=4 cov=3774.00
+ACGA
+>contig_67 len=4 cov=5253.00
+ACGG
+>contig_68 len=4 cov=7303.00
+CGCT
+>contig_69 len=4 cov=7547.00
+CGCG
+>contig_70 len=4 cov=6846.00
+CGCA
+>contig_71 len=4 cov=10599.00
+CGCC
+>contig_72 len=4 cov=10719.00
+GCTG
+>contig_73 len=4 cov=5152.00
+GCTT
+>contig_74 len=4 cov=2744.00
+GCTA
+>contig_75 len=4 cov=3523.00
+GCTC
+>contig_76 len=4 cov=4174.00
+CTGT
+>contig_77 len=4 cov=6509.00
+CTGA
+>contig_78 len=4 cov=8380.00
+CTGC
+>contig_79 len=4 cov=9655.00
+CTGG
+>contig_80 len=4 cov=3081.00
+TGTC
+>contig_81 len=4 cov=3354.00
+TGTG
+>contig_82 len=4 cov=5238.00
+TGTT
+>contig_83 len=4 cov=2299.00
+TGTA
+>contig_84 len=4 cov=4771.00
+GTCG
+>contig_85 len=4 cov=2927.00
+GTCT
+>contig_86 len=4 cov=2451.00
+GTCC
+>contig_87 len=4 cov=4888.00
+GTCA
+>contig_88 len=4 cov=4707.00
+TCGG
+>contig_89 len=4 cov=4165.00
+TCGA
+>contig_90 len=4 cov=3796.00
+TCGT
+>contig_91 len=4 cov=7424.00
+TCGC
+>contig_92 len=4 cov=7115.00
+CGGT
+>contig_93 len=4 cov=9233.00
+CGGC
+>contig_94 len=4 cov=4377.00
+CGGA
+>contig_95 len=4 cov=4547.00
+CGGG
+>contig_96 len=4 cov=6529.00
+GGTG
+>contig_97 len=4 cov=4034.00
+GGTC
+>contig_98 len=4 cov=5418.00
+GGTT
+>contig_99 len=4 cov=4367.00
+GGTA
+>contig_100 len=4 cov=5328.00
+GTGG
+>contig_101 len=4 cov=4599.00
+GTGA
+>contig_102 len=4 cov=2781.00
+GTGT
+>contig_103 len=4 cov=5147.00
+GTGC
+>contig_104 len=4 cov=5036.00
+TGGA
+>contig_105 len=4 cov=8804.00
+TGGC
+>contig_106 len=4 cov=6540.00
+TGGT
+>contig_107 len=4 cov=3912.00
+TGGG
+>contig_108 len=4 cov=4983.00
+GGAT
+>contig_109 len=4 cov=2396.00
+GGAC
+>contig_110 len=4 cov=5164.00
+GGAA
+>contig_111 len=4 cov=2729.00
+GGAG
+>contig_112 len=4 cov=7204.00
+GATG
+>contig_113 len=4 cov=5798.00
+GATC
+>contig_114 len=4 cov=4999.00
+GATA
+>contig_115 len=4 cov=5279.00
+GATT
+>contig_116 len=4 cov=2700.00
+ACAC
+>contig_117 len=4 cov=3446.00
+ACAT
+>contig_118 len=4 cov=3671.00
+ACAA
+>contig_119 len=4 cov=4260.00
+ACAG
+>contig_120 len=4 cov=5422.00
+CGTC
+>contig_121 len=4 cov=3747.00
+CGTA
+>contig_122 len=4 cov=4432.00
+CGTG
+>contig_123 len=4 cov=6102.00
+CGTT
+>contig_124 len=4 cov=5933.00
+TCTG
+>contig_125 len=4 cov=4239.00
+TCTT
+>contig_126 len=4 cov=3211.00
+TCTC
+>contig_127 len=4 cov=1610.00
+TCTA
+>contig_128 len=4 cov=6990.00
+ATCG
+>contig_129 len=4 cov=4395.00
+ATCT
+>contig_130 len=4 cov=4963.00
+ATCC
+>contig_131 len=4 cov=7151.00
+ATCA
+>contig_132 len=4 cov=4781.00
+CGAC
+>contig_133 len=4 cov=5456.00
+CGAA
+>contig_134 len=4 cov=6960.00
+CGAT
+>contig_135 len=4 cov=2982.00
+CGAG
+>contig_136 len=4 cov=9532.00
+GCGC
+>contig_137 len=4 cov=7295.00
+GCGT
+>contig_138 len=4 cov=7499.00
+GCGA
+>contig_139 len=4 cov=8165.00
+GCGG
+>contig_140 len=4 cov=6984.00
+TGCG
+>contig_141 len=4 cov=7883.00
+TGCC
+>contig_142 len=4 cov=6323.00
+TGCT
+>contig_143 len=4 cov=5313.00
+TGCA
+>contig_144 len=4 cov=4176.00
+GTAA
+>contig_145 len=4 cov=2485.00
+GTAG
+>contig_146 len=4 cov=3141.00
+GTAC
+>contig_147 len=4 cov=3223.00
+GTAT
+>contig_148 len=4 cov=4966.00
+TAAA
+>contig_149 len=4 cov=4131.00
+TAAC
+>contig_150 len=4 cov=4056.00
+TAAT
+>contig_151 len=4 cov=2262.00
+TAAG
+>contig_152 len=4 cov=6708.00
+AAAC
+>contig_153 len=4 cov=8701.00
+AAAA
+>contig_154 len=4 cov=5844.00
+AAAT
+>contig_155 len=4 cov=6096.00
+AAAG
+>contig_156 len=4 cov=6266.00
+AACG
+>contig_157 len=4 cov=5346.00
+AACC
+>contig_158 len=4 cov=5141.00
+AACA
+>contig_159 len=4 cov=4280.00
+AACT
+>contig_160 len=4 cov=5137.00
+TTCC
+>contig_161 len=4 cov=6273.00
+TTCA
+>contig_162 len=4 cov=4831.00
+TTCT
+>contig_163 len=4 cov=5354.00
+TTCG
+>contig_164 len=4 cov=4758.00
+CCGA
+>contig_165 len=4 cov=8058.00
+CCGC
+>contig_166 len=4 cov=7148.00
+CCGG
+>contig_167 len=4 cov=5118.00
+CCGT
+>contig_168 len=4 cov=6959.00
+GAAA
+>contig_169 len=4 cov=4648.00
+GAAC
+>contig_170 len=4 cov=6066.00
+GAAG
+>contig_171 len=4 cov=4316.00
+GAAT
+>contig_172 len=4 cov=4526.00
+AATT
+>contig_173 len=4 cov=4293.00
+AATA
+>contig_174 len=4 cov=5294.00
+AATC
+>contig_175 len=4 cov=5330.00
+AATG
+>contig_176 len=4 cov=5137.00
+ATTG
+>contig_177 len=4 cov=6026.00
+ATTT
+>contig_178 len=4 cov=4029.00
+ATTA
+>contig_179 len=4 cov=4253.00
+ATTC
+>contig_180 len=4 cov=3664.00
+TTGT
+>contig_181 len=4 cov=3802.00
+TTGG
+>contig_182 len=4 cov=5178.00
+TTGA
+>contig_183 len=4 cov=6972.00
+TTGC
+>contig_184 len=4 cov=7228.00
+GCAA
+>contig_185 len=4 cov=5208.00
+GCAC
+>contig_186 len=4 cov=5845.00
+GCAT
+>contig_187 len=4 cov=8211.00
+GCAG
+>contig_188 len=4 cov=6699.00
+CAAA
+>contig_189 len=4 cov=5544.00
+CAAC
+>contig_190 len=4 cov=2255.00
+CAAG
+>contig_191 len=4 cov=5217.00
+CAAT
+>contig_192 len=4 cov=4513.00
+AAGA
+>contig_193 len=4 cov=5301.00
+AAGC
+>contig_194 len=4 cov=3468.00
+AAGT
+>contig_195 len=4 cov=3421.00
+AAGG
+>contig_196 len=4 cov=7449.00
+CATC
+>contig_197 len=4 cov=3805.00
+CATG
+>contig_198 len=4 cov=3195.00
+CATA
+>contig_199 len=4 cov=5293.00
+CATT
+>contig_200 len=4 cov=8921.00
+GCCA
+>contig_201 len=4 cov=4442.00
+GCCT
+>contig_202 len=4 cov=4658.00
+GCCC
+>contig_203 len=4 cov=9093.00
+GCCG
+>contig_204 len=4 cov=1576.00
+ACTA
+>contig_205 len=4 cov=3424.00
+ACTT
+>contig_206 len=4 cov=5396.00
+ACTG
+>contig_207 len=4 cov=2519.00
+ACTC
+>contig_208 len=4 cov=1826.00
+CTAA
+>contig_209 len=4 cov=2244.00
+CTAT
+>contig_210 len=4 cov=2562.00
+CTAC
+>contig_211 len=4 cov=286.00
+CTAG
+>contig_212 len=4 cov=3775.00
+GGCC
+>contig_213 len=4 cov=7881.00
+GGCA
+>contig_214 len=4 cov=10672.00
+GGCG
+>contig_215 len=4 cov=4891.00
+GGCT
+>contig_216 len=4 cov=6445.00
+TCAG
+>contig_217 len=4 cov=4733.00
+TCAC
+>contig_218 len=4 cov=4968.00
+TCAA
+>contig_219 len=4 cov=4872.00
+TCAT
+>contig_220 len=4 cov=3213.00
+ATAC
+>contig_221 len=4 cov=2272.00
+ATAG
+>contig_222 len=4 cov=4680.00
+ATAA
+>contig_223 len=4 cov=4210.00
+ATAT
+>contig_224 len=4 cov=3644.00
+TACG
+>contig_225 len=4 cov=4471.00
+TACC
+>contig_226 len=4 cov=2340.00
+TACA
+>contig_227 len=4 cov=2617.00
+TACT
+>contig_228 len=4 cov=5655.00
+GTTG
+>contig_229 len=4 cov=4143.00
+GTTA
+>contig_230 len=4 cov=6718.00
+GTTT
+>contig_231 len=4 cov=4531.00
+GTTC
+>contig_232 len=4 cov=4687.00
+GGGC
+>contig_233 len=4 cov=2923.00
+GGGA
+>contig_234 len=4 cov=3276.00
+GGGT
+>contig_235 len=4 cov=2453.00
+GGGG
+>contig_236 len=4 cov=2738.00
+TAGC
+>contig_237 len=4 cov=1043.00
+TAGG
+>contig_238 len=4 cov=1515.00
+TAGT
+>contig_239 len=4 cov=1558.00
+TAGA
+>contig_240 len=4 cov=6454.00
+AGCA
+>contig_241 len=4 cov=3653.00
+AGCT
+>contig_242 len=4 cov=7311.00
+AGCG
+>contig_243 len=4 cov=4850.00
+AGCC
+>contig_244 len=4 cov=3410.00
+AGGT
+>contig_245 len=4 cov=4500.00
+AGGC
+>contig_246 len=4 cov=2942.00
+AGGA
+>contig_247 len=4 cov=2434.00
+AGGG
+>contig_248 len=4 cov=2603.00
+GAGT
+>contig_249 len=4 cov=3433.00
+GAGC
+>contig_250 len=4 cov=3181.00
+GAGA
+>contig_251 len=4 cov=2102.00
+GAGG
+>contig_252 len=4 cov=4244.00
+AGTT
+>contig_253 len=4 cov=2597.00
+AGTA
+>contig_254 len=4 cov=3529.00
+AGTG
+>contig_255 len=4 cov=2512.00
+AGTC
